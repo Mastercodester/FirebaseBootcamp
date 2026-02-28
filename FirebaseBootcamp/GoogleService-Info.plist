@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>746749991605-8agi2hrcbklt2tn3tmf4kdl0oa3sp40r.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.746749991605-8agi2hrcbklt2tn3tmf4kdl0oa3sp40r</string>
+	<key>API_KEY</key>
+	<string>AIzaSyADsVjvnOW_4v9zEJcwuC0WzVUPeyh8saQ</string>
+	<key>GCM_SENDER_ID</key>
+	<string>746749991605</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.smokkehouse.FirebaseBootcamp</string>
+	<key>PROJECT_ID</key>
+	<string>fir-camp-7f2da</string>
+	<key>STORAGE_BUCKET</key>
+	<string>fir-camp-7f2da.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:746749991605:ios:83c843c2e5bfe0dad7bcfc</string>
+</dict>
+</plist>
